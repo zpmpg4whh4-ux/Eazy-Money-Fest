@@ -15,12 +15,12 @@
      COMPLETA de og.jpg publicada en GitHub Pages. Si algún día cambias el nombre del
      repositorio o tu usuario, actualiza las 2 URLs de abajo (og:image y twitter:image).
      ============================================================================ -->
-<meta property="og:image" content="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/assets/og.jpg">
+<meta property="og:image" content="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/assets/og.jpg">
+<meta name="twitter:image" content="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" id="fav" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/assets/favicon.png" type="image/png">
+<link rel="icon" id="fav" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -172,7 +172,7 @@ footer .btns{justify-content:center;margin:18px 0}
 <body id="top">
 <a class="skip" href="#main">Saltar al contenido</a>
 <header><div class="wrap nav">
-<a class="brand" href="#top" aria-label="Eazy Money Fest, inicio"><img data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/assets/logo.png" alt="" width="38" height="38"><div>Eazy Money Fest <span>Vol.3</span></div></a>
+<a class="brand" href="#top" aria-label="Eazy Money Fest, inicio"><img data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.png" alt="" width="38" height="38"><div>Eazy Money Fest <span>Vol.3</span></div></a>
 <nav aria-label="Principal"><ul><li><a href="#info">Info</a></li><li><a href="#asi-se-vivio">Así se vivió</a></li><li><a href="#participa">Participa</a></li><li><a href="#registro">Registro</a></li><li><a href="#lugar">Lugar</a></li></ul></nav>
 <a class="btn p" href="#registro" style="min-height:40px;padding:8px 18px">Quiero tocar</a>
 </div></header>
@@ -181,7 +181,7 @@ footer .btns{justify-content:center;margin:18px 0}
 <section class="hero" style="border:0"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
 <div class="wrap">
 <span class="mono live"><i></i>Convocatoria abierta</span>
-<img class="logo" data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/assets/logo.png" alt="Eazy Money Fest" width="708" height="720" fetchpriority="high">
+<img class="logo" data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.png" alt="Eazy Money Fest" width="708" height="720" fetchpriority="high">
 <h1>Eazy Money Fest <b>Vol. 3</b></h1>
 <div class="when"><strong>Martes 27 de abril de 2027 · 3:00 p. m.</strong><span>Niza 66, Col. Juárez, Ciudad de México</span></div>
 <div class="btns"><a class="btn p" href="#registro">Quiero participar ↘</a><a class="btn" id="gcal" href="#" target="_blank" rel="noopener noreferrer">+ Google Calendar</a><button class="btn" id="ics" type="button">Descargar .ics</button><a class="btn" href="https://www.instagram.com/eazymoneyfest" target="_blank" rel="noopener noreferrer">@eazymoneyfest ↗</a></div>
@@ -260,7 +260,7 @@ footer .btns{justify-content:center;margin:18px 0}
 </main>
 
 <footer><div class="wrap">
-<img data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/assets/logo.png" alt="Eazy Money Fest" width="120" height="122" loading="lazy">
+<img data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.png" alt="Eazy Money Fest" width="120" height="122" loading="lazy">
 <p class="mono">27 abr 2027 · Niza 66 · Col. Juárez · CDMX</p>
 <div class="btns"><a class="btn p" href="#registro">Quiero tocar</a><a class="btn" href="https://www.instagram.com/eazymoneyfest" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="btn" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/" target="_blank" rel="noopener noreferrer">Eazy Money Records ↗</a></div>
 <p class="mono">Eazy Money Records &lt;3$ · Web by @d3m.alt</p>
@@ -277,11 +277,11 @@ const LINEUP=[];   // artistas confirmados: [{n:'AKA',ig:'https://instagram.com/
 const CUPOS={restantes:null}; // número de lugares disponibles, ej. {restantes:12} → null = oculto
 /* ---------- IMÁGENES (ImgBB) ----------
    Pega aquí el ENLACE DIRECTO de cada imagen (el que empieza con https://i.ibb.co/...).
-   Si dejas una en '' la página usa la imagen de la carpeta assets/ de tu repositorio (ASSETS_BASE). */
-/* Dónde viven tus imágenes: la carpeta assets/ de tu repositorio, ya publicada en GitHub Pages.
+   Si dejas una en '' la página usa la imagen que está en la raíz de tu repositorio (ASSETS_BASE). */
+/* Dónde viven tus imágenes: la raíz de tu repositorio, ya publicada en GitHub Pages.
    Así se ven desde cualquier lugar donde abras la página (GitHub Pages, Jimdo, un probador de HTML, etc.).
    Si cambias el nombre del repositorio o tu usuario, cambia solo esta línea. */
-const ASSETS_BASE='https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/assets/';
+const ASSETS_BASE='https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/';
 const IMG={
   logo:    '',  // ← logo.png     (PNG transparente; se usa en encabezado, portada y footer)
   favicon: '',  // ← favicon.png  (ícono de la pestaña)
