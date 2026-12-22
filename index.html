@@ -21,6 +21,11 @@
 <meta name="twitter:image" content="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" id="fav" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/favicon.png" type="image/png">
+<link rel="canonical" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/">
+<meta property="og:url" content="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Eazy Money Fest">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicEvent","name":"Eazy Money Fest Vol. 3","description":"Tercera edición del Eazy Money Fest, el festival de Eazy Money Records en la Ciudad de México. Convocatoria abierta para artistas.","startDate":"2027-04-27T15:00:00-06:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Niza 66","address":{"@type":"PostalAddress","streetAddress":"Niza 66, Col. Juárez","addressLocality":"Ciudad de México","addressCountry":"MX"}},"image":"https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/og.jpg","organizer":{"@type":"Organization","name":"Eazy Money Records","url":"https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -167,24 +172,58 @@ footer .btns{justify-content:center;margin:18px 0}
 @media(max-width:520px){.facts{grid-template-columns:1fr}.cd div{flex:1 1 40%}
  .nav{gap:8px}.brand{font-size:.92rem;gap:7px;min-width:0}.brand img{width:32px;height:32px}.nav>.btn{white-space:nowrap;min-height:38px!important;padding:6px 14px!important;font-size:.66rem;flex:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}.rail{overflow-x:auto;mask-image:none}}
+
+/* ===== EXTRAS v2 ===== */
+.prog-top{position:fixed;top:0;left:0;right:0;height:3px;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--neon),var(--vio));z-index:70}
+.spot{position:fixed;inset:0;z-index:58;pointer-events:none;background:radial-gradient(520px circle at var(--x,50%) var(--y,30%),rgba(246,21,244,.11),transparent 62%);opacity:0;transition:opacity .5s}.spot.on{opacity:1}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);z-index:80;background:var(--p2);border:1px solid var(--neon);color:var(--w);padding:12px 20px;border-radius:999px;font:500 .78rem var(--m);letter-spacing:.08em;opacity:0;pointer-events:none;transition:.35s;max-width:90vw;text-align:center}.toast.on{opacity:1;transform:translate(-50%,0)}
+.hbg{position:absolute;inset:-40px 0 0;z-index:-1;background-size:cover;background-position:center;filter:blur(4px) saturate(1.35);opacity:.2;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 15%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 40%,#000 15%,transparent 72%);will-change:transform}
+.stars{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.spk{position:absolute;background:var(--neon);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:tw 3.4s ease-in-out infinite;opacity:0}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:.9;transform:scale(1) rotate(45deg)}}
+.logo{cursor:pointer;-webkit-tap-highlight-color:transparent}
+nav a.on{color:var(--w);border-color:var(--neon)}
+.lead2{color:var(--txt);max-width:62ch;margin:-20px 0 34px;font-size:1.08rem}
+.sub{display:none;margin-top:6px}.sub.on{display:block}
+.hrs{list-style:none;padding:0;border-top:1px solid var(--line)}
+.hrs li{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.hrs b{font:400 clamp(1.5rem,3vw,2.2rem)/1 var(--d);color:var(--neon);font-variant-numeric:tabular-nums}
+.hrs span{font:400 clamp(1.1rem,2vw,1.5rem)/1.2 var(--d);text-transform:uppercase}
+.pub{display:grid;gap:8px;padding:clamp(24px,4vw,48px);border:1px solid var(--line);border-radius:24px;background:var(--p1)}
+.pub strong{font:400 clamp(2.6rem,8vw,6rem)/1 var(--d);text-transform:uppercase;background:linear-gradient(100deg,var(--neon),var(--vio));-webkit-background-clip:text;background-clip:text;color:transparent}
+.fq{border-bottom:1px solid var(--line)}
+.fq summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font:400 clamp(1.2rem,2.4vw,1.7rem)/1.2 var(--d);text-transform:uppercase;position:relative}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font:400 2rem var(--d);color:var(--neon);transition:.3s}
+.fq[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.fq p{color:var(--txt);padding:0 0 22px;max-width:62ch}
+.fqw{border-top:1px solid var(--line);max-width:860px}
+.ali{display:flex;flex-wrap:wrap;gap:14px}
+.ali a,.ali span{padding:16px 24px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font:400 1.3rem var(--d);text-transform:uppercase;transition:.3s}
+.ali a:hover{border-color:var(--neon)}
+.fnote{display:block;margin-top:6px;color:var(--mut);font-size:.8rem}
+@media(max-width:900px){.hrs li{grid-template-columns:1fr;gap:4px}.toast{bottom:96px}.lead2{margin-top:-12px}}
+@media(prefers-reduced-motion:reduce){.spk{animation:none;opacity:.5}.hbg{transform:none!important}}
 </style>
 </head>
 <body id="top">
+<div class="prog-top" id="pt" aria-hidden="true"></div><div class="spot" id="spot" aria-hidden="true"></div><div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:14px;text-align:center;background:#1c1230">Activa JavaScript para ver la galería, la cuenta regresiva y el registro. Fecha: martes 27 de abril de 2027, 3:00 p. m. · Niza 66, Col. Juárez, CDMX · Info: instagram.com/eazymoneyfest</p></noscript>
 <a class="skip" href="#main">Saltar al contenido</a>
 <header><div class="wrap nav">
 <a class="brand" href="#top" aria-label="Eazy Money Fest, inicio"><img data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.png" alt="" width="38" height="38"><div>Eazy Money Fest <span>Vol.3</span></div></a>
-<nav aria-label="Principal"><ul><li><a href="#info">Info</a></li><li><a href="#asi-se-vivio">Así se vivió</a></li><li><a href="#participa">Participa</a></li><li><a href="#registro">Registro</a></li><li><a href="#lugar">Lugar</a></li></ul></nav>
+<nav aria-label="Principal"><ul><li><a href="#info">Info</a></li><li><a href="#asi-se-vivio">Así se vivió</a></li><li><a href="#participa">Participa</a></li><li><a href="#registro">Registro</a></li><li><a href="#lugar">Lugar</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
 <a class="btn p" href="#registro" style="min-height:40px;padding:8px 18px">Quiero tocar</a>
 </div></header>
 
 <main id="main">
-<section class="hero" style="border:0"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+<section class="hero" style="border:0"><div class="hbg" id="hbg" aria-hidden="true"></div><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="stars" id="stars" aria-hidden="true"></div>
 <div class="wrap">
 <span class="mono live"><i></i>Convocatoria abierta</span>
 <img class="logo" data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.png" alt="Eazy Money Fest" width="708" height="720" fetchpriority="high">
 <h1>Eazy Money Fest <b>Vol. 3</b></h1>
 <div class="when"><strong>Martes 27 de abril de 2027 · 3:00 p. m.</strong><span>Niza 66, Col. Juárez, Ciudad de México</span></div>
-<div class="btns"><a class="btn p" href="#registro">Quiero participar ↘</a><a class="btn" id="gcal" href="#" target="_blank" rel="noopener noreferrer">+ Google Calendar</a><button class="btn" id="ics" type="button">Descargar .ics</button><a class="btn" href="https://www.instagram.com/eazymoneyfest" target="_blank" rel="noopener noreferrer">@eazymoneyfest ↗</a></div>
+<div class="btns"><a class="btn p" href="#registro">Quiero participar ↘</a><a class="btn" id="gcal" href="#" target="_blank" rel="noopener noreferrer">+ Google Calendar</a><button class="btn" id="ics" type="button">Descargar .ics</button><a class="btn" href="https://www.instagram.com/eazymoneyfest" target="_blank" rel="noopener noreferrer">@eazymoneyfest ↗</a><button class="btn" id="share" type="button">Compartir ↗</button></div>
 <span class="mono live cupos" id="cupos"></span>
 <div id="cdw"><div class="cd" role="timer" aria-live="off" aria-label="Cuenta regresiva al festival"><div><b id="cd-d">--</b><small>Días</small></div><div><b id="cd-h">--</b><small>Horas</small></div><div><b id="cd-m">--</b><small>Min</small></div><div><b id="cd-s">--</b><small>Seg</small></div></div></div>
 </div></section>
@@ -193,6 +232,7 @@ footer .btns{justify-content:center;margin:18px 0}
 
 <section id="info"><div class="wrap">
 <div class="sh"><h2 class="rv">Lo <em>básico</em></h2><span class="mono">01 / Info</span></div>
+<p class="lead2 rv">Eazy Money Fest es el festival de Eazy Money Records, en la Ciudad de México. Esta es su tercera edición y llega con convocatoria abierta para sumar nuevos artistas.</p>
 <div class="facts">
 <div class="fc rv"><span class="mono">Fecha</span><strong>27 abr 2027</strong><p>Martes</p></div>
 <div class="fc rv"><span class="mono">Hora</span><strong>3:00 p. m.</strong><p>Inicio del evento</p></div>
@@ -202,23 +242,33 @@ footer .btns{justify-content:center;margin:18px 0}
 
 <section id="asi-se-vivio" style="padding-bottom:clamp(40px,6vw,80px)"><div class="wrap">
 <div class="sh"><h2 class="rv">Así se <em>vivió</em></h2><span class="mono">02 / Ediciones pasadas</span></div></div>
-<div class="rail" id="rail"><div class="rt" id="rt"></div></div></section>
+<div class="rail" id="rail"><div class="rt" id="rt"></div></div>
+<div class="wrap" style="margin-top:28px"><a class="btn" href="https://www.instagram.com/p/DekoGi7jlL-/" target="_blank" rel="noopener noreferrer">Ver la edición anterior en Instagram ↗</a></div></section>
 
 <section id="lineup" hidden><div class="wrap">
 <div class="sh"><h2 class="rv">Lineup <em>confirmado</em></h2><span class="mono">03 / Artistas</span></div>
 <div class="lu" id="lu"></div></div></section>
 
+<section id="horarios" hidden><div class="wrap">
+<div class="sh"><h2 class="rv">Horarios</h2><span class="mono">Orden del día</span></div>
+<ul class="hrs" id="hrs"></ul></div></section>
+
+<section id="publico" hidden><div class="wrap">
+<div class="sh"><h2 class="rv">Para el <em>público</em></h2><span class="mono">Entrada</span></div>
+<div class="pub rv"><strong id="pub-e"></strong><p id="pub-n" style="color:var(--txt)"></p></div></div></section>
+
 <section id="participa"><div class="wrap">
 <div class="sh"><h2 class="rv">¿Quieres tocar <em>en el Vol. 3?</em></h2><span class="mono">04 / Participa</span></div>
+<p class="rv" style="color:var(--txt);max-width:62ch;margin:-20px 0 32px;font-size:1.05rem">El registro de artistas está abierto. Son tres pasos: llena el formulario, haz la transferencia de $349 MXN y mándanos tus datos y comprobante por WhatsApp.</p>
 <div class="steps">
-<div class="st rv"><h3>Llena tu registro</h3><p>Tu nombre real, tu aka, tus redes y el link a tus fotos o press kit. Queda guardado al instante.</p></div>
-<div class="st rv"><h3>Transfiere $349</h3><p>Al terminar el registro te mostramos los datos de transferencia para apartar tu lugar.</p></div>
-<div class="st rv"><h3>Mándalo por WhatsApp</h3><p>Envías tu comprobante con tus datos ya armados en el mensaje. Nosotros confirmamos tu lugar.</p></div>
+<div class="st rv"><h3>Llena tu registro</h3><p>Completa el formulario con tu nombre real, aka, redes y el link a tus fotos o press kit. Ahí queda guardado tu registro.</p></div>
+<div class="st rv"><h3>Transfiere $349 MXN</h3><p>Haz la transferencia a la cuenta que te mostramos al terminar tu registro (BBVA, a nombre de Mauricio Ibarra) y guarda tu comprobante.</p></div>
+<div class="st rv"><h3>Mándalo por WhatsApp</h3><p>Envíanos tus datos, tu press kit y el comprobante de pago por WhatsApp para confirmar tu lugar.</p></div>
 </div>
 <div class="two">
 <div class="card rv"><span class="mono">Cuota de registro</span>
 <div class="price"><b>$349</b><span class="mono">MXN</span></div>
-<h3>Ten esto listo</h3><p style="color:var(--mut);font-size:.9rem">Marca lo que ya tienes. Te sirve de guía antes de registrarte.</p>
+<h3>Lo que tienes que mandar</h3><p style="color:var(--mut);font-size:.9rem">Ten esto listo antes de registrarte:</p>
 <ul class="chk" id="chk"></ul>
 <div class="mono" id="chkt">0 de 5 listos</div><div class="prog"><i id="chkb"></i></div></div>
 
@@ -232,7 +282,7 @@ footer .btns{justify-content:center;margin:18px 0}
 <div class="row"><div class="f"><label for="c">WhatsApp o correo <i>*</i></label><input id="c" name="contacto" type="text" autocomplete="tel" required maxlength="120"></div>
 <div class="f"><label for="g">Género o estilo</label><input id="g" name="genero" type="text" maxlength="80"></div></div>
 <div class="f"><label for="r">Link a tus redes (IG, Spotify o YouTube) <i>*</i></label><input id="r" name="redes" type="text" inputmode="url" placeholder="instagram.com/..." required maxlength="300"></div>
-<div class="f"><label for="p">Link a fotos o press kit (Drive, carpeta) <i>*</i></label><input id="p" name="presskit" type="text" inputmode="url" placeholder="drive.google.com/..." required maxlength="300"></div>
+<div class="f"><label for="p">Link a fotos o press kit (Drive, carpeta) <span style="color:var(--mut);text-transform:none;letter-spacing:0">· opcional, o mándalas por WhatsApp</span></label><input id="p" name="presskit" type="text" inputmode="url" placeholder="drive.google.com/..." required maxlength="300"></div>
 <div class="f"><label for="m">Mensaje</label><textarea id="m" name="mensaje" maxlength="500"></textarea></div>
 <button class="btn p" id="sb" type="submit" style="width:100%">Guardar mi registro ↗</button>
 <p class="fm" id="fm" role="status" aria-live="polite"></p>
@@ -254,15 +304,23 @@ footer .btns{justify-content:center;margin:18px 0}
 <p style="color:var(--txt)">Col. Juárez, Ciudad de México</p>
 <p style="margin-top:16px"><span class="mono">Fecha</span><br>Martes 27 de abril de 2027</p>
 <p style="margin-top:10px"><span class="mono">Hora</span><br>Desde las 3:00 p. m.</p>
-<div class="btns" style="margin-top:24px"><a class="btn p" href="https://www.google.com/maps/search/?api=1&query=Niza+66+Col.+Ju%C3%A1rez+Ciudad+de+M%C3%A9xico" target="_blank" rel="noopener noreferrer">Cómo llegar ↗</a><a class="btn" href="https://www.instagram.com/eazymoneyfest" target="_blank" rel="noopener noreferrer">@eazymoneyfest ↗</a></div></div>
+<div class="btns" style="margin-top:24px"><a class="btn p" href="https://www.google.com/maps/search/?api=1&query=Niza+66+Col.+Ju%C3%A1rez+Ciudad+de+M%C3%A9xico" target="_blank" rel="noopener noreferrer">Google Maps ↗</a><a class="btn" href="https://waze.com/ul?q=Niza%2066%20Col.%20Ju%C3%A1rez%20Ciudad%20de%20M%C3%A9xico&navigate=yes" target="_blank" rel="noopener noreferrer">Waze ↗</a><a class="btn" href="https://maps.apple.com/?q=Niza%2066%2C%20Col.%20Ju%C3%A1rez%2C%20Ciudad%20de%20M%C3%A9xico" target="_blank" rel="noopener noreferrer">Apple Maps ↗</a><button class="btn" id="cpdir" type="button">Copiar dirección</button></div></div>
 <div class="map rv" aria-hidden="true"><div><div class="pin"></div><strong>Niza 66</strong><span class="mono">Col. Juárez · CDMX</span></div></div>
 </div></div></section>
+
+<section id="faq"><div class="wrap">
+<div class="sh"><h2 class="rv">Preguntas <em>frecuentes</em></h2><span class="mono">07 / FAQ</span></div>
+<div class="fqw" id="fq"></div></div></section>
+
+<section id="aliados" hidden style="border:0"><div class="wrap">
+<div class="sh"><h2 class="rv">Con el <em>apoyo</em> de</h2><span class="mono">Aliados</span></div>
+<div class="ali" id="ali"></div></div></section>
 </main>
 
 <footer><div class="wrap">
 <img data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.png" alt="Eazy Money Fest" width="120" height="122" loading="lazy">
 <p class="mono">27 abr 2027 · Niza 66 · Col. Juárez · CDMX</p>
-<div class="btns"><a class="btn p" href="#registro">Quiero tocar</a><a class="btn" href="https://www.instagram.com/eazymoneyfest" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="btn" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/" target="_blank" rel="noopener noreferrer">Eazy Money Records ↗</a></div>
+<div class="btns"><a class="btn p" href="#registro">Quiero tocar</a><a class="btn" href="https://www.instagram.com/eazymoneyfest" target="_blank" rel="noopener noreferrer">Instagram ↗</a><button class="btn" id="share2" type="button">Compartir ↗</button><a class="btn" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/" target="_blank" rel="noopener noreferrer">Eazy Money Records ↗</a></div>
 <p class="mono">Eazy Money Records &lt;3$ · Web by @d3m.alt</p>
 </div></footer>
 <div class="sticky" id="sticky"><a class="btn p" href="#registro">Quiero tocar · $349 MXN</a></div>
@@ -309,6 +367,12 @@ const LUGAR='Niza 66, Col. Juárez, Ciudad de México',TITULO='Eazy Money Fest V
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
+/* ===== EXTRAS (configurables): déjalos vacíos para ocultarlos ===== */
+const PUBLICO={entrada:'',nota:''};  // ej. {entrada:'Entrada libre',nota:'Cupo limitado'}  → vacío = sección oculta
+const HORARIOS=[];                   // ej. [{h:'3:00 p. m.',t:'Apertura de puertas'}]       → vacío = sección oculta
+const ALIADOS=[];                    // ej. [{n:'Marca',url:'https://...'}]                  → vacío = sección oculta
+const FAQ_EXTRA=[];                  // ej. [{q:'¿Pregunta?',a:'Respuesta.'}]                → se suman al final del FAQ
+
 /* ticker */
 const t=Array(4).fill('Eazy Money Fest Vol. 3 ✳ 27 abril 2027 ✳ Niza 66 ✳ Convocatoria abierta ✳ Cuota $349 MXN ✳').join(' ');$('tk').innerHTML=`<div>${t}</div><div>${t}</div>`;
 
@@ -334,14 +398,14 @@ const rmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const tiles=FOTOS.map((s,i)=>`<button type="button" data-i="${i}" aria-label="Ver foto ${i+1} de ${FOTOS.length}"><img src="${s}" alt="Edición pasada del Eazy Money Fest, foto ${i+1}" loading="lazy" width="1179" height="786"></button>`).join('');
 $('rt').innerHTML=rmo?tiles:tiles+tiles.replace(/ data-i="/g,' aria-hidden="true" tabindex="-1" data-i="');
 let cur=0;const lb=$('lb');
-function show(i){cur=(i+FOTOS.length)%FOTOS.length;$('lbi').src=FOTOS[cur];$('lbi').alt='Edición pasada, foto '+(cur+1);$('lbc').textContent=(cur+1)+' / '+FOTOS.length}
+function show(i){cur=(i+FOTOS.length)%FOTOS.length;new Image().src=FOTOS[(cur+1)%FOTOS.length];new Image().src=FOTOS[(cur-1+FOTOS.length)%FOTOS.length];$('lbi').src=FOTOS[cur];$('lbi').alt='Edición pasada, foto '+(cur+1);$('lbc').textContent=(cur+1)+' / '+FOTOS.length}
 $('rt').onclick=e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.i%FOTOS.length);lb.showModal()};
 $('lbx').onclick=()=>lb.close();$('lbp').onclick=()=>show(cur-1);$('lbn').onclick=()=>show(cur+1);
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
 
 /* checklist */
-const ITEMS=[['Nombre real',''],['Aka','Tu nombre artístico, como quieres aparecer'],['Fotografías de tu proyecto / press kit','Link a Drive o carpeta'],['Enlaces de tus redes','Instagram, Spotify o YouTube'],['Comprobante de la transferencia','De los $349 MXN de la cuota']];
+const ITEMS=[['Nombre real',''],['Aka','Tu nombre artístico, como quieres aparecer'],['Fotografías de tu proyecto / press kit','Link a Drive o carpeta, o mándalas por WhatsApp'],['Enlaces de tus redes','Instagram y Spotify o YouTube'],['Comprobante de la transferencia','De los $349 MXN de la cuota']];
 $('chk').innerHTML=ITEMS.map(x=>`<li><label><input type="checkbox"><span>${x[0]}${x[1]?`<small>${x[1]}</small>`:''}</span></label></li>`).join('');
 $('chk').addEventListener('change',()=>{const n=document.querySelectorAll('#chk input:checked').length;$('chkt').textContent=`${n} de ${ITEMS.length} listos`;$('chkb').style.width=n/ITEMS.length*100+'%'});
 
@@ -349,14 +413,14 @@ $('chk').addEventListener('change',()=>{const n=document.querySelectorAll('#chk 
 const rf=$('rf'),fm=$('fm'),sb=$('sb'),msg=(c,t)=>{fm.className='fm '+c;fm.textContent=t};
 const fix=v=>{v=v.trim();return v&&!/^https?:\/\//i.test(v)?'https://'+v:v};
 rf.addEventListener('submit',async e=>{e.preventDefault();
- for(const id of['n','a','c','r','p'])if(!$(id).value.trim()){msg('er','Completa los campos obligatorios.');$(id).focus();return}
- for(const id of['r','p']){const v=fix($(id).value);try{if(!new URL(v).hostname.includes('.'))throw 0}catch(_){msg('er','Revisa el link de '+(id==='r'?'tus redes':'tus fotos o press kit')+'.');$(id).focus();return}$(id).value=v}
+ for(const id of['n','a','c','r'])if(!$(id).value.trim()){msg('er','Completa los campos obligatorios.');$(id).focus();return}
+ for(const id of['r','p']){if(id==='p'&&!$(id).value.trim())continue;const v=fix($(id).value);try{if(!new URL(v).hostname.includes('.'))throw 0}catch(_){msg('er','Revisa el link de '+(id==='r'?'tus redes':'tus fotos o press kit')+'.');$(id).focus();return}$(id).value=v}
  sb.disabled=true;msg('','Guardando…');
  const D=Object.fromEntries(new FormData(rf));let saved=true;
  try{const r=await fetch(ENDPOINT,{method:'POST',body:new FormData(rf),headers:{Accept:'application/json'}});if(!r.ok)throw 0}catch(_){saved=false}
- const txt=`Hola Eazy Money Fest, quiero tocar en el Vol. 3 (27 abr 2027).\n\nNombre: ${D.nombre}\nAka: ${D.aka}\nContacto: ${D.contacto}\nEstilo: ${D.genero||'—'}\nRedes: ${D.redes}\nFotos / press kit: ${D.presskit}${D.mensaje?'\nMensaje: '+D.mensaje:''}\n\nAdjunto mi comprobante de $349 MXN.`;
+ const txt=`Hola Eazy Money Fest, quiero tocar en el Vol. 3 (27 abr 2027).\n\nNombre: ${D.nombre}\nAka: ${D.aka}\nContacto: ${D.contacto}\nEstilo: ${D.genero||'—'}\nRedes: ${D.redes}\nFotos / press kit: ${D.presskit||'Te las mando por este chat'}${D.mensaje?'\nMensaje: '+D.mensaje:''}\n\nAdjunto mi comprobante de $349 MXN.`;
  $('wa').href=`https://wa.me/${WA}?text=${encodeURIComponent(txt)}`;$('wan').textContent='Se abre el chat con tu mensaje ya armado. Solo adjunta tu comprobante.';
- $('payw').innerHTML=`<dl class="pay"><dt>Monto</dt><dd>$349 MXN</dd><dt>Banco</dt><dd>${esc(PAGO.banco)}</dd><dt>Beneficiario</dt><dd>${esc(PAGO.beneficiario)}</dd><dt>CLABE</dt><dd>${esc(PAGO.clabe.replace(/(\d{3})(\d{3})(\d{11})(\d)/,'$1 $2 $3 $4'))}</dd></dl><button class="btn" type="button" id="cp" style="margin-top:10px;width:100%">Copiar CLABE</button>`;
+ $('payw').innerHTML=`<span class="mono">Datos para la transferencia · cuota de registro</span><dl class="pay" style="margin-top:8px"><dt>Monto</dt><dd>$349 MXN</dd><dt>Banco</dt><dd>${esc(PAGO.banco)}</dd><dt>Beneficiario</dt><dd>${esc(PAGO.beneficiario)}</dd><dt>CLABE</dt><dd>${esc(PAGO.clabe.replace(/(\d{3})(\d{3})(\d{11})(\d)/,'$1 $2 $3 $4'))}</dd></dl><button class="btn" type="button" id="cp" style="margin-top:10px;width:100%">Copiar CLABE</button>`;
  $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(PAGO.clabe);$('cp').textContent='¡Copiada!'}catch(_){$('cp').textContent=PAGO.clabe}};
  rf.style.display='none';$('done').classList.add('on');
  if(!saved)msg('er','No pudimos guardar tu registro en línea, pero puedes mandarlo por WhatsApp.');
@@ -366,6 +430,50 @@ $('again').onclick=()=>{rf.reset();rf.style.display='';$('done').classList.remov
 /* entrada + botón fijo móvil */
 if('IntersectionObserver'in window&&!rmo){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>io.observe(e))}else document.querySelectorAll('.rv').forEach(e=>e.classList.add('on'));
 if('IntersectionObserver'in window){const seen=new Set(),so=new IntersectionObserver(es=>{es.forEach(x=>x.isIntersecting?seen.add(x.target):seen.delete(x.target));$('sticky').classList.toggle('off',seen.size>0)},{threshold:.15});so.observe($('registro'));so.observe(document.querySelector('footer'))}
+
+/* ===== EXTRAS v2 ===== */
+const aviso=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(aviso.t);aviso.t=setTimeout(()=>t.classList.remove('on'),2600)};
+const copiar=async(txt,ok)=>{try{await navigator.clipboard.writeText(txt);aviso(ok)}catch(_){aviso(txt)}};
+async function compartir(){const d={title:TITULO,text:'Eazy Money Fest Vol. 3 · 27 abr 2027 · Niza 66, CDMX. Convocatoria abierta para artistas.',url:location.href.split('#')[0]};
+ try{if(navigator.share){await navigator.share(d);return}}catch(e){if(e&&e.name==='AbortError')return}
+ copiar(d.url,'Link copiado ✓')}
+$('share').onclick=compartir;$('share2').onclick=compartir;$('cpdir').onclick=()=>copiar(LUGAR,'Dirección copiada ✓');
+
+/* secciones configurables */
+if(HORARIOS.length){$('horarios').hidden=false;$('hrs').innerHTML=HORARIOS.map(x=>`<li><b>${esc(x.h)}</b><span>${esc(x.t)}</span></li>`).join('')}
+if(PUBLICO.entrada){$('publico').hidden=false;$('pub-e').textContent=PUBLICO.entrada;$('pub-n').textContent=PUBLICO.nota||''}
+if(ALIADOS.length){$('aliados').hidden=false;$('ali').innerHTML=ALIADOS.map(a=>a.url?`<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.n)}</a>`:`<span>${esc(a.n)}</span>`).join('')}
+const FAQ=[
+ ['¿Cuándo y dónde es?','Martes 27 de abril de 2027, desde las 3:00 p. m., en Niza 66, Col. Juárez, Ciudad de México.'],
+ ['¿Cuánto cuesta registrarme?','La cuota de registro es de $349 MXN, por transferencia. Los datos de la cuenta aparecen al terminar tu registro.'],
+ ['¿Cómo confirmo mi lugar?','Llena el formulario, haz la transferencia y mándanos por WhatsApp tus datos, tu press kit y el comprobante de pago. Con eso confirmamos tu lugar.'],
+ ['¿Puedo mandar mis fotos por WhatsApp?','Sí. Puedes dejar vacío el campo del link y mandarnos tus fotos o tu press kit por el chat, junto con tu comprobante.'],
+ ['¿Dónde veo las novedades?','En Instagram, en @eazymoneyfest.']
+].concat(FAQ_EXTRA.map(x=>[x.q,x.a]));
+$('fq').innerHTML=FAQ.map(x=>`<details class="fq"><summary>${esc(x[0])}</summary><p>${esc(x[1])}</p></details>`).join('');
+
+/* portada: foto de fondo, estrellas, spotlight, progreso */
+const hb=$('hbg');hb.style.backgroundImage=`url(${FOTOS[1]})`;
+if(!rmo){$('stars').innerHTML=Array.from({length:22},()=>{const z=6+Math.random()*16;return `<i class="spk" style="left:${Math.random()*100}%;top:${Math.random()*100}%;width:${z}px;height:${z}px;animation-delay:${(Math.random()*4).toFixed(2)}s;animation-duration:${(2.6+Math.random()*3).toFixed(2)}s;background:${Math.random()>.35?'var(--neon)':'var(--vio)'}"></i>`}).join('')}
+if(matchMedia('(pointer:fine)').matches&&!rmo){const sp=$('spot');addEventListener('pointermove',e=>{sp.style.setProperty('--x',e.clientX+'px');sp.style.setProperty('--y',e.clientY+'px');sp.classList.add('on')},{passive:true});document.addEventListener('pointerleave',()=>sp.classList.remove('on'))}
+let rq=false;addEventListener('scroll',()=>{if(rq)return;rq=true;requestAnimationFrame(()=>{const h=document.documentElement,mx=h.scrollHeight-innerHeight;$('pt').style.transform=`scaleX(${mx>0?Math.min(1,scrollY/mx):0})`;if(!rmo&&scrollY<1200)hb.style.transform=`translateY(${scrollY*.18}px)`;rq=false})},{passive:true});
+
+/* clic en el logo: lluvia de estrellas */
+document.querySelector('.logo').addEventListener('click',e=>{if(rmo)return;for(let i=0;i<16;i++){const s=document.createElement('i');s.className='spk';const z=8+Math.random()*14,a=Math.random()*Math.PI*2,d=70+Math.random()*130;s.style.cssText=`position:fixed;left:${e.clientX}px;top:${e.clientY}px;width:${z}px;height:${z}px;z-index:90;pointer-events:none;animation:none;opacity:1;background:${i%3?'var(--neon)':'var(--vio)'}`;document.body.appendChild(s);s.animate([{transform:'translate(-50%,-50%) scale(.2) rotate(0)',opacity:1},{transform:`translate(calc(-50% + ${Math.cos(a)*d}px),calc(-50% + ${Math.sin(a)*d}px)) scale(1) rotate(180deg)`,opacity:0}],{duration:900+Math.random()*500,easing:'cubic-bezier(.2,.7,.3,1)'}).onfinish=()=>s.remove()}});
+
+/* menú: sección activa */
+if('IntersectionObserver'in window){const links=[...document.querySelectorAll('nav a')],byId=Object.fromEntries(links.map(a=>[a.getAttribute('href').slice(1),a]));
+ const io2=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){links.forEach(l=>l.classList.remove('on'));const t=byId[x.target.id]||(x.target.id==='registro'?byId.participa:null);if(t)t.classList.add('on')}}),{rootMargin:'-40% 0px -55% 0px'});
+ ['info','asi-se-vivio','participa','lugar','faq'].forEach(id=>{const e=document.getElementById(id);if(e)io2.observe(e)})}
+
+/* lightbox: deslizar con el dedo */
+(()=>{let x0=null;lb.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))})})();
+
+/* registro: guarda el borrador por si cierran la página */
+(()=>{const K='emf3-borrador',ids=['n','a','c','g','r','p','m'];
+ try{const d=JSON.parse(localStorage.getItem(K)||'{}');ids.forEach(i=>{if(d[i]&&!$(i).value)$(i).value=d[i]})}catch(_){}
+ rf.addEventListener('input',()=>{try{const d={};ids.forEach(i=>d[i]=$(i).value);localStorage.setItem(K,JSON.stringify(d))}catch(_){}});
+ rf.addEventListener('submit',()=>setTimeout(()=>{if($('done').classList.contains('on'))try{localStorage.removeItem(K)}catch(_){}} ,1500))})();
 </script>
 </body>
 </html>
