@@ -360,7 +360,7 @@ const FOTOS=IMG.fotos.map((u,i)=>u||`${ASSETS_BASE}foto-${i+1}.jpg`);
 document.querySelectorAll('[data-img]').forEach(el=>{el.src=IMG[el.dataset.img]||`${ASSETS_BASE}${el.dataset.img}.png`});
 document.getElementById('fav').href=IMG.favicon||ASSETS_BASE+'favicon.png';
 if(IMG.og)document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(m=>m.content=IMG.og);
-const ENDPOINT='https://formspree.io/f/xaqgokvv';
+const ENDPOINT='https://formspree.io/f/xkjbproj';
 const IG='https://www.instagram.com/eazymoneyfest';
 const START=new Date('2027-04-27T15:00:00-06:00'),END=new Date(START.getTime()+4*3600e3);
 const LUGAR='Niza 66, Col. Juárez, Ciudad de México',TITULO='Eazy Money Fest Vol. 3';
