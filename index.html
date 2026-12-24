@@ -2,13 +2,15 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#07040d">
 <title>Eazy Money Fest Vol. 3 · 8 mayo 2027 · CDMX</title>
 <meta name="description" content="Eazy Money Fest Vol. 3. Sábado 8 de mayo de 2027, 3:00 p. m., Niza 66, Col. Juárez, CDMX. Convocatoria abierta para artistas.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Eazy Money Fest Vol. 3 · 8 mayo 2027">
 <meta property="og:description" content="Convocatoria abierta. Niza 66, Col. Juárez, CDMX. Registra tu proyecto.">
+<meta name="twitter:title" content="Eazy Money Fest Vol. 3 · 8 mayo 2027">
+<meta name="twitter:description" content="Convocatoria abierta. Niza 66, Col. Juárez, CDMX. Registra tu proyecto.">
 <!-- ============================================================================
      VISTA PREVIA AL COMPARTIR (WhatsApp / Instagram / redes)
      Las redes no leen rutas relativas ni ejecutan JavaScript, así que aquí va la URL
@@ -18,6 +20,7 @@
 <meta property="og:image" content="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logotipo del Eazy Money Fest Vol. 3">
 <meta name="twitter:image" content="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" id="fav" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/favicon.png" type="image/png">
@@ -38,7 +41,7 @@ a{color:inherit}img{max-width:100%;display:block}button{font:inherit;color:inher
 :focus-visible{outline:2px solid var(--neon);outline-offset:3px}
 .skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--w);color:var(--bg);padding:10px 14px;font:500 .8rem var(--m)}.skip:focus{top:10px}
 .mono{font:400 .72rem/1.5 var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
-.wrap{padding-inline:var(--pad);max-width:1280px;margin-inline:auto}
+.wrap{padding-inline:var(--pad);padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(var(--pad),env(safe-area-inset-right));max-width:1280px;margin-inline:auto}
 header{position:sticky;top:0;z-index:50;background:rgba(7,4,13,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 1.1rem var(--d);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
@@ -164,10 +167,10 @@ footer .btns{justify-content:center;margin:18px 0}
  nav ul{display:none}
  .facts{grid-template-columns:1fr 1fr}.steps,.two,.venue{grid-template-columns:1fr}.row{grid-template-columns:1fr}
  .tick{margin:0 -6vw}
- .sticky{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:55;transition:.3s}
- .sticky.off{opacity:0;pointer-events:none;transform:translateY(20px)}
+ .sticky{display:block;position:fixed;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));z-index:55;transition:opacity .3s,transform .3s}
+ .sticky.off{opacity:0;pointer-events:none;transform:translateY(20px);visibility:hidden;transition:opacity .3s,transform .3s,visibility 0s linear .3s}
  .sticky .btn{width:100%}
- footer{padding-bottom:100px}
+ footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
 }
 @media(max-width:520px){.facts{grid-template-columns:1fr}.cd div{flex:1 1 40%}
  .nav{gap:8px}.brand{font-size:.92rem;gap:7px;min-width:0}.brand img{width:32px;height:32px}.nav>.btn{white-space:nowrap;min-height:38px!important;padding:6px 14px!important;font-size:.66rem;flex:none}}
@@ -175,7 +178,7 @@ footer .btns{justify-content:center;margin:18px 0}
 
 /* ===== EXTRAS v2 ===== */
 .prog-top{position:fixed;top:0;left:0;right:0;height:3px;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--neon),var(--vio));z-index:70}
-.spot{position:fixed;inset:0;z-index:58;pointer-events:none;background:radial-gradient(520px circle at var(--x,50%) var(--y,30%),rgba(246,21,244,.11),transparent 62%);opacity:0;transition:opacity .5s}.spot.on{opacity:1}
+.spot{position:fixed;inset:0;z-index:58;pointer-events:none;background:radial-gradient(520px circle at var(--x,50%) var(--y,30%),rgba(246,21,244,.16),transparent 62%);opacity:0;transition:opacity .5s}.spot.on{opacity:1}
 .toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);z-index:80;background:var(--p2);border:1px solid var(--neon);color:var(--w);padding:12px 20px;border-radius:999px;font:500 .78rem var(--m);letter-spacing:.08em;opacity:0;pointer-events:none;transition:.35s;max-width:90vw;text-align:center}.toast.on{opacity:1;transform:translate(-50%,0)}
 .hbg{position:absolute;inset:-40px 0 0;z-index:-1;background-size:cover;background-position:center;filter:blur(2px) saturate(1.3);opacity:.28;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 15%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 40%,#000 15%,transparent 72%);will-change:transform}
 .stars{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
@@ -204,23 +207,64 @@ nav a.on{color:var(--w);border-color:var(--neon)}
 .fnote{display:block;margin-top:6px;color:var(--mut);font-size:.8rem}
 @media(max-width:900px){.hrs li{grid-template-columns:1fr;gap:4px}.toast{bottom:96px}.lead2{margin-top:-12px}}
 @media(prefers-reduced-motion:reduce){.spk{animation:none;opacity:.5}.hbg{transform:none!important}}
+
+/* ===== AUDITORÍA v3 ===== */
+/* menú móvil */
+#mbtn{display:none;align-items:center;gap:8px;min-height:40px;padding:6px 14px;border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;font:500 .68rem var(--m);letter-spacing:.1em;text-transform:uppercase;flex:none}
+#mbtn:hover{border-color:var(--neon)}
+.bars{width:16px;height:10px;position:relative;display:inline-block}
+.bars i{position:absolute;left:0;right:0;height:2px;background:currentColor;border-radius:2px;transition:.25s}
+.bars i:nth-child(1){top:0}.bars i:nth-child(2){bottom:0}
+#mbtn[aria-expanded=true] .bars i:nth-child(1){top:4px;transform:rotate(45deg)}
+#mbtn[aria-expanded=true] .bars i:nth-child(2){bottom:4px;transform:rotate(-45deg)}
+.navr{display:flex;align-items:center;gap:10px}
+.navr>.btn{white-space:nowrap}
+/* spotlight solo en portada */
+.spot{position:absolute;z-index:0;inset:0}
+.hero .wrap{position:relative;z-index:1}
+.hero.off *{animation-play-state:paused!important}
+/* mapa ilustrativo */
+.map small{display:block;margin-top:10px;font:400 .62rem var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+/* foco FAQ y avisos */
+.fq summary:focus-visible{outline:2px solid var(--neon);outline-offset:4px;border-radius:6px}
+.fq summary:hover{color:var(--neon)}
+.fq p{color:var(--w)}
+.fm.er{padding:12px 14px;border:1px solid #ff9aa8;border-radius:12px;background:rgba(255,154,168,.08);color:#ffd0d7}
+.fm:empty{display:none}
+#wafb{display:none}#wafb.on{display:flex}
+.priv{font-size:.78rem;color:var(--mut);line-height:1.5}
+.priv button{background:none;border:0;padding:0;color:var(--w);text-decoration:underline;font:inherit;cursor:pointer}
+.f .err{display:none;margin-top:5px;color:#ffb3be;font-size:.8rem}
+.f.bad .err{display:block}
+.f.bad input,.f.bad textarea{border-color:#ff9aa8}
+@media(max-width:900px){
+ #mbtn{display:inline-flex}
+ nav{position:static}
+ nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;padding:6px var(--pad) 18px;background:rgba(7,4,13,.98);border-bottom:1px solid var(--line);max-height:calc(100dvh - 64px);overflow:auto}
+ nav ul.open{display:flex}
+ nav li a{display:block;padding:15px 0;border-bottom:1px solid var(--line);font-size:.82rem}
+ nav li:last-child a{border-bottom:0}
+}
+@media(max-width:400px){.brand div{font-size:.8rem}.brand img{width:28px;height:28px}.navr{gap:6px}#mbtn{padding:6px 10px}.nav>.navr>.btn{padding:6px 10px!important;font-size:.6rem!important}}
+@media(max-width:340px){.brand div{display:none}}
 </style>
 </head>
 <body id="top">
-<div class="prog-top" id="pt" aria-hidden="true"></div><div class="spot" id="spot" aria-hidden="true"></div><div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="prog-top" id="pt" aria-hidden="true"></div><div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="padding:14px;text-align:center;background:#1c1230">Activa JavaScript para ver la galería, la cuenta regresiva y el registro. Fecha: sábado 8 de mayo de 2027, 3:00 p. m. · Niza 66, Col. Juárez, CDMX · Info: instagram.com/eazymoneyfest</p></noscript>
 <a class="skip" href="#main">Saltar al contenido</a>
 <header><div class="wrap nav">
-<a class="brand" href="#top" aria-label="Eazy Money Fest, inicio"><img data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.png" alt="" width="38" height="38"><div>Eazy Money Fest <span>Vol.3</span></div></a>
-<nav aria-label="Principal"><ul><li><a href="#info">Info</a></li><li><a href="#asi-se-vivio">Así se vivió</a></li><li><a href="#participa">Participa</a></li><li><a href="#registro">Registro</a></li><li><a href="#lugar">Lugar</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
+<a class="brand" href="#top" aria-label="Eazy Money Fest, inicio"><img data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.webp" alt="" width="38" height="38"><div>Eazy Money Fest <span>Vol.3</span></div></a>
+<div class="navr"><nav aria-label="Principal"><ul id="menu"><li><a href="#info">Info</a></li><li><a href="#asi-se-vivio">Así se vivió</a></li><li><a href="#participa">Participa</a></li><li><a href="#registro">Registro</a></li><li><a href="#lugar">Lugar</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
 <a class="btn p" href="#registro" style="min-height:40px;padding:8px 18px">Quiero tocar</a>
+<button id="mbtn" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span id="mbl">Menú</span></button></div>
 </div></header>
 
 <main id="main">
-<section class="hero" style="border:0"><div class="hbg" id="hbg" aria-hidden="true"></div><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="stars" id="stars" aria-hidden="true"></div>
+<section class="hero" id="hero" style="border:0"><div class="spot" id="spot" aria-hidden="true"></div><div class="hbg" id="hbg" aria-hidden="true"></div><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="stars" id="stars" aria-hidden="true"></div>
 <div class="wrap">
 <span class="mono live"><i></i>Convocatoria abierta</span>
-<img class="logo" data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.png" alt="Eazy Money Fest" width="708" height="720" fetchpriority="high">
+<img class="logo" data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.webp" alt="Eazy Money Fest" width="708" height="720" fetchpriority="high">
 <h1>Eazy Money Fest <b>Vol. 3</b></h1>
 <div class="when"><strong>Sábado 8 de mayo de 2027 · 3:00 p. m.</strong><span>Niza 66, Col. Juárez, Ciudad de México</span></div>
 <div class="btns"><a class="btn p" href="#registro">Quiero participar ↘</a><a class="btn" id="gcal" href="#" target="_blank" rel="noopener noreferrer">+ Google Calendar</a><button class="btn" id="ics" type="button">Descargar .ics</button><a class="btn" href="https://www.instagram.com/eazymoneyfest" target="_blank" rel="noopener noreferrer">@eazymoneyfest ↗</a><button class="btn" id="share" type="button">Compartir ↗</button></div>
@@ -274,20 +318,22 @@ nav a.on{color:var(--w);border-color:var(--neon)}
 
 <div class="card rv" id="registro"><span class="mono">05 / Registro de artistas</span><h3 style="margin-top:6px">Regístrate</h3>
 <p style="color:var(--mut);font-size:.9rem;margin-bottom:18px">Los campos con <span style="color:var(--neon)">*</span> son obligatorios.</p>
-<form id="rf" novalidate>
+<form id="rf" novalidate aria-describedby="priv">
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="no">
 <input type="hidden" name="_subject" value="Registro — Eazy Money Fest Vol. 3">
-<div class="row"><div class="f"><label for="n">Nombre real <i>*</i></label><input id="n" name="nombre" type="text" autocomplete="name" required maxlength="100"></div>
-<div class="f"><label for="a">Aka <i>*</i></label><input id="a" name="aka" type="text" autocomplete="nickname" required maxlength="80"></div></div>
-<div class="row"><div class="f"><label for="c">WhatsApp o correo <i>*</i></label><input id="c" name="contacto" type="text" autocomplete="tel" required maxlength="120"></div>
+<div class="row"><div class="f"><label for="n">Nombre real <i>*</i></label><input id="n" aria-describedby="e-n" name="nombre" type="text" autocomplete="name" required maxlength="100"><span class="err" id="e-n">Escribe tu nombre real.</span></div>
+<div class="f"><label for="a">Aka <i>*</i></label><input id="a" aria-describedby="e-a" name="aka" type="text" autocomplete="nickname" required maxlength="80"><span class="err" id="e-a">Escribe tu aka.</span></div></div>
+<div class="row"><div class="f"><label for="c">WhatsApp o correo <i>*</i></label><input id="c" aria-describedby="e-c" name="contacto" type="text" autocomplete="tel" required maxlength="120"><span class="err" id="e-c">Escribe un WhatsApp (10 dígitos) o un correo válido.</span></div>
 <div class="f"><label for="g">Género o estilo</label><input id="g" name="genero" type="text" maxlength="80"></div></div>
-<div class="f"><label for="r">Link a tus redes (IG, Spotify o YouTube) <i>*</i></label><input id="r" name="redes" type="text" inputmode="url" placeholder="instagram.com/... o tu @" required maxlength="300"></div>
-<div class="f"><label for="p">Link a fotos o press kit (Drive, carpeta) <span style="color:var(--mut);text-transform:none;letter-spacing:0">· opcional, o mándalas por WhatsApp</span></label><input id="p" name="presskit" type="text" inputmode="url" placeholder="drive.google.com/..." maxlength="300"></div>
+<div class="f"><label for="r">Link a tus redes (IG, Spotify o YouTube) <i>*</i></label><input id="r" aria-describedby="e-r" name="redes" type="text" inputmode="url" placeholder="instagram.com/... o tu @" required maxlength="300"><span class="err" id="e-r">Pon un link válido o tu @ de Instagram.</span></div>
+<div class="f"><label for="p">Link a fotos o press kit (Drive, carpeta) <span style="color:var(--mut);text-transform:none;letter-spacing:0">· opcional, o mándalas por WhatsApp</span></label><input id="p" aria-describedby="e-p" name="presskit" type="text" inputmode="url" placeholder="drive.google.com/..." maxlength="300"><span class="err" id="e-p">Revisa el link de tus fotos o press kit.</span></div>
 <div class="f"><label for="m">Mensaje</label><textarea id="m" name="mensaje" maxlength="500"></textarea></div>
 <button class="btn p" id="sb" type="submit" style="width:100%">Guardar mi registro ↗</button>
-<p class="fm" id="fm" role="status" aria-live="polite"></p>
+<p class="fm" id="fm" role="alert" aria-live="assertive" tabindex="-1"></p>
+<a class="btn" id="wafb" href="#" target="_blank" rel="noopener noreferrer">Mandar mis datos por WhatsApp de todos modos ↗</a>
+<p class="priv" id="priv">Usamos tus datos solo para gestionar tu registro. Mientras escribes se guarda un borrador en este navegador, solo durante esta sesión, para que no pierdas lo escrito. Se borra al enviar. <button type="button" id="clr">Borrar borrador ahora</button></p>
 </form>
-<div class="done" id="done" aria-live="polite">
+<div class="done" id="done" role="status" aria-live="polite" tabindex="-1">
 <span class="mono">Paso 1 de 2 listo</span><h3>Registro guardado ✓</h3>
 <p style="color:var(--txt)">Ahora mándanos tus datos por WhatsApp para que podamos confirmar tu lugar. El registro no tiene costo.</p>
 <a class="btn p" id="wa" href="#" target="_blank" rel="noopener noreferrer">Mandar mis datos por WhatsApp ↗</a>
@@ -304,7 +350,7 @@ nav a.on{color:var(--w);border-color:var(--neon)}
 <p style="margin-top:16px"><span class="mono">Fecha</span><br>Sábado 8 de mayo de 2027</p>
 <p style="margin-top:10px"><span class="mono">Hora</span><br>Desde las 3:00 p. m.</p>
 <div class="btns" style="margin-top:24px"><a class="btn p" href="https://www.google.com/maps/search/?api=1&query=Niza+66+Col.+Ju%C3%A1rez+Ciudad+de+M%C3%A9xico" target="_blank" rel="noopener noreferrer">Google Maps ↗</a><a class="btn" href="https://waze.com/ul?q=Niza%2066%20Col.%20Ju%C3%A1rez%20Ciudad%20de%20M%C3%A9xico&navigate=yes" target="_blank" rel="noopener noreferrer">Waze ↗</a><a class="btn" href="https://maps.apple.com/?q=Niza%2066%2C%20Col.%20Ju%C3%A1rez%2C%20Ciudad%20de%20M%C3%A9xico" target="_blank" rel="noopener noreferrer">Apple Maps ↗</a><button class="btn" id="cpdir" type="button">Copiar dirección</button></div></div>
-<div class="map rv" aria-hidden="true"><div><div class="pin"></div><strong>Niza 66</strong><span class="mono">Col. Juárez · CDMX</span></div></div>
+<div class="map rv" aria-hidden="true"><div><div class="pin"></div><strong>Niza 66</strong><span class="mono">Col. Juárez · CDMX</span><small>Ilustración · no es un mapa real</small></div></div>
 </div></div></section>
 
 <section id="faq"><div class="wrap">
@@ -317,12 +363,12 @@ nav a.on{color:var(--w);border-color:var(--neon)}
 </main>
 
 <footer><div class="wrap">
-<img data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.png" alt="Eazy Money Fest" width="120" height="122" loading="lazy">
+<img data-img="logo" src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.webp" alt="Eazy Money Fest" width="120" height="122" loading="lazy" decoding="async">
 <p class="mono">8 may 2027 · Niza 66 · Col. Juárez · CDMX</p>
 <div class="btns"><a class="btn p" href="#registro">Quiero tocar</a><a class="btn" href="https://www.instagram.com/eazymoneyfest" target="_blank" rel="noopener noreferrer">Instagram ↗</a><button class="btn" id="share2" type="button">Compartir ↗</button><a class="btn" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/" target="_blank" rel="noopener noreferrer">Eazy Money Records ↗</a></div>
 <p class="mono">Eazy Money Records &lt;3$ · Web by @d3m.alt</p>
 </div></footer>
-<div class="sticky" id="sticky"><a class="btn p" href="#registro">Quiero tocar · Registro gratis</a></div>
+<div class="sticky off" id="sticky"><a class="btn p" href="#registro">Quiero tocar · Registro gratis</a></div>
 
 <dialog id="lb" aria-label="Foto de edición pasada"><span class="mono" id="lbc"></span><button class="lbb" id="lbx" aria-label="Cerrar">✕</button><button class="lbb" id="lbp" aria-label="Anterior">←</button><button class="lbb" id="lbn" aria-label="Siguiente">→</button><img id="lbi" alt=""></dialog>
 
@@ -332,7 +378,7 @@ const WA='525641106612';
 const LINEUP=[];   // artistas confirmados: [{n:'AKA',ig:'https://instagram.com/...',estilo:'Rap'}]  → vacío = sección oculta
 const CUPOS={restantes:null}; // número de lugares disponibles, ej. {restantes:12} → null = oculto
 /* ---------- IMÁGENES (ImgBB) ----------
-   Pega aquí el ENLACE DIRECTO de cada imagen (el que empieza con https://i.ibb.co/...).
+   Pega aquí el ENLACE DIRECTO de cada imagen (el que empieza con https://i.ibb.co/...). Por defecto se usan logo.webp, foto-N.webp y portada.webp (con respaldo en los originales .png/.jpg).
    Si dejas una en '' la página usa la imagen que está en la raíz de tu repositorio (ASSETS_BASE). */
 /* Dónde viven tus imágenes: la raíz de tu repositorio, ya publicada en GitHub Pages.
    Así se ven desde cualquier lugar donde abras la página (GitHub Pages, Jimdo, un probador de HTML, etc.).
@@ -354,13 +400,23 @@ const IMG={
     ''   // ← foto-9.jpg
   ]
 };
-const FOTOS=IMG.fotos.map((u,i)=>u||`${ASSETS_BASE}foto-${i+1}.jpg`);
-document.querySelectorAll('[data-img]').forEach(el=>{el.src=IMG[el.dataset.img]||`${ASSETS_BASE}${el.dataset.img}.png`});
+const FOTOS=IMG.fotos.map((u,i)=>u||`${ASSETS_BASE}foto-${i+1}.webp`);
+/* Formatos: se usan .webp (más ligeros). Los originales .jpg/.png siguen en el repositorio y sirven de respaldo automático si un .webp falta o el navegador no lo abre. */
+document.addEventListener('error',e=>{const i=e.target;if(i&&i.tagName==='IMG'&&/\.webp(\?|$)/.test(i.src)&&!i.dataset.fb){i.dataset.fb='1';i.src=i.src.replace(/\.webp/,/logo\.webp/.test(i.src)?'.png':'.jpg')}},true);
+document.querySelectorAll('[data-img]').forEach(el=>{el.src=IMG[el.dataset.img]||`${ASSETS_BASE}${el.dataset.img}.webp`});
 document.getElementById('fav').href=IMG.favicon||ASSETS_BASE+'favicon.png';
 if(IMG.og)document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(m=>m.content=IMG.og);
 const ENDPOINT='https://formspree.io/f/xkjbproj';
 const IG='https://www.instagram.com/eazymoneyfest';
-const START=new Date('2027-05-08T15:00:00-06:00'),END=new Date(START.getTime()+4*3600e3);
+/* Hora de término NO confirmada. Mientras DURACION_HORAS sea null no se muestra ni se envía ninguna hora de fin:
+   - la cuenta regresiva cuenta SOLO hasta el INICIO (8 may 2027, 3:00 p. m. CDMX); después dice "ya comenzó" y no afirma que terminó
+   - el .ics no lleva DTEND (RFC 5545: sin DTEND el evento termina en DTSTART, es decir, sin duración)
+   - Google Calendar exige inicio y fin en el enlace; se usa inicio = fin (permitido) para no inventar duración
+   Cuando confirmen la duración, escribe aquí las horas (ej. 8). */
+const DURACION_HORAS=null;
+const START=new Date('2027-05-08T15:00:00-06:00'),END=DURACION_HORAS?new Date(START.getTime()+DURACION_HORAS*3600e3):null;
+const CAL_END=END||START;
+if(!/^52\d{10}$/.test(WA))console.warn('WA con formato inesperado');
 const LUGAR='Niza 66, Col. Juárez, Ciudad de México',TITULO='Eazy Money Fest Vol. 3';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -377,7 +433,7 @@ const t=Array(4).fill('Eazy Money Fest Vol. 3 ✳ 8 mayo 2027 ✳ Niza 66 ✳ Co
 /* cuenta regresiva */
 const pad=n=>String(n).padStart(2,'0');
 function tick(){const d=START-Date.now();
- if(d<=0){const live=Date.now()<END;$('cdw').innerHTML=`<p class="cdmsg">${live?'¡Es hoy! Ya empezó':'Gracias por ser parte del Vol. 3'}</p>`;return clearInterval(iv)}
+ if(d<=0){const fin=END&&Date.now()>=END;$('cdw').innerHTML=fin?'<p class="cdmsg">Gracias por ser parte del Vol. 3</p>':'<p class="cdmsg">El Vol. 3 ya comenzó</p><p class="mono" style="margin-top:10px">Novedades en @eazymoneyfest</p>';return clearInterval(iv)}
  $('cd-d').textContent=Math.floor(d/864e5);$('cd-h').textContent=pad(Math.floor(d/36e5)%24);$('cd-m').textContent=pad(Math.floor(d/6e4)%60);$('cd-s').textContent=pad(Math.floor(d/1e3)%60)}
 const iv=setInterval(tick,1000);tick();
 
@@ -387,17 +443,18 @@ if(LINEUP.length){$('lineup').hidden=false;$('lu').innerHTML=LINEUP.map(a=>`<${a
 
 /* calendario */
 const z=d=>d.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
-$('gcal').href=`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(TITULO)}&dates=${z(START)}/${z(END)}&location=${encodeURIComponent(LUGAR)}&details=${encodeURIComponent('Eazy Money Records presenta. '+IG)}`;
-$('ics').onclick=()=>{const s=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Eazy Money Fest//Vol3//ES','BEGIN:VEVENT','UID:vol3-2027@eazymoneyfest','DTSTAMP:'+z(new Date()),'DTSTART:'+z(START),'DTEND:'+z(END),'SUMMARY:'+TITULO,'LOCATION:'+LUGAR.replace(/,/g,'\\,'),'DESCRIPTION:Eazy Money Records presenta. '+IG,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+$('gcal').href=`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(TITULO)}&dates=${z(START)}/${z(CAL_END)}&ctz=America/Mexico_City&location=${encodeURIComponent(LUGAR)}&details=${encodeURIComponent('Eazy Money Records presenta. '+IG+(DURACION_HORAS?'':' · Hora de término por confirmar.'))}`;
+$('ics').onclick=()=>{const s=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Eazy Money Fest//Vol3//ES','BEGIN:VEVENT','UID:vol3-2027@eazymoneyfest','DTSTAMP:'+z(new Date()),'DTSTART:'+z(START),...(DURACION_HORAS?['DTEND:'+z(END)]:[]),'SUMMARY:'+TITULO,'LOCATION:'+LUGAR.replace(/,/g,'\\,'),'DESCRIPTION:Eazy Money Records presenta. '+IG+(DURACION_HORAS?'':' · Hora de término por confirmar.'),'END:VEVENT','END:VCALENDAR'].join('\r\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/calendar'}));a.download='eazy-money-fest-vol3.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)};
 
 /* galería + lightbox */
 const rmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const tiles=FOTOS.map((s,i)=>`<button type="button" data-i="${i}" aria-label="Ver foto ${i+1} de ${FOTOS.length}"><img src="${s}" alt="Edición pasada del Eazy Money Fest, foto ${i+1}" loading="lazy" width="1179" height="786"></button>`).join('');
+const tiles=FOTOS.map((s,i)=>`<button type="button" data-i="${i}" aria-label="Ver foto ${i+1} de ${FOTOS.length}"><img src="${s}" alt="Edición pasada del Eazy Money Fest, foto ${i+1}" loading="lazy" decoding="async" width="1179" height="786"></button>`).join('');
 $('rt').innerHTML=rmo?tiles:tiles+tiles.replace(/ data-i="/g,' aria-hidden="true" tabindex="-1" data-i="');
 let cur=0;const lb=$('lb');
 function show(i){cur=(i+FOTOS.length)%FOTOS.length;new Image().src=FOTOS[(cur+1)%FOTOS.length];new Image().src=FOTOS[(cur-1+FOTOS.length)%FOTOS.length];$('lbi').src=FOTOS[cur];$('lbi').alt='Edición pasada, foto '+(cur+1);$('lbc').textContent=(cur+1)+' / '+FOTOS.length}
-$('rt').onclick=e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.i%FOTOS.length);lb.showModal()};
+let lbFrom=null;$('rt').onclick=e=>{const b=e.target.closest('button');if(!b)return;lbFrom=b;show(+b.dataset.i%FOTOS.length);lb.showModal()};
+lb.addEventListener('close',()=>{if(lbFrom&&document.contains(lbFrom))lbFrom.focus()});
 $('lbx').onclick=()=>lb.close();$('lbp').onclick=()=>show(cur-1);$('lbn').onclick=()=>show(cur+1);
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
@@ -410,22 +467,44 @@ $('chk').addEventListener('change',()=>{const n=document.querySelectorAll('#chk 
 /* registro */
 const rf=$('rf'),fm=$('fm'),sb=$('sb'),msg=(c,t)=>{fm.className='fm '+c;fm.textContent=t};
 const fix=v=>{v=v.trim();if(/^@[\w.]{1,30}$/.test(v))v='instagram.com/'+v.slice(1);return v&&!/^https?:\/\//i.test(v)?'https://'+v:v};
-rf.addEventListener('submit',async e=>{e.preventDefault();
- for(const id of['n','a','c','r'])if(!$(id).value.trim()){msg('er','Completa los campos obligatorios.');$(id).focus();return}
- for(const id of['r','p']){if(id==='p'&&!$(id).value.trim())continue;const v=fix($(id).value);try{if(!new URL(v).hostname.includes('.'))throw 0}catch(_){msg('er','Revisa el link de '+(id==='r'?'tus redes':'tus fotos o press kit')+'.');$(id).focus();return}$(id).value=v}
- sb.disabled=true;msg('','Guardando…');
- const D=Object.fromEntries(new FormData(rf));let saved=true;
- try{const r=await fetch(ENDPOINT,{method:'POST',body:new FormData(rf),headers:{Accept:'application/json'}});if(!r.ok)throw 0}catch(_){saved=false}
- const txt=`Hola Eazy Money Fest, quiero tocar en el Vol. 3 (8 may 2027).\n\nNombre: ${D.nombre}\nAka: ${D.aka}\nContacto: ${D.contacto}\nEstilo: ${D.genero||'—'}\nRedes: ${D.redes}\nFotos / press kit: ${D.presskit||'Te las mando por este chat'}${D.mensaje?'\nMensaje: '+D.mensaje:''}`;
- $('wa').href=`https://wa.me/${WA}?text=${encodeURIComponent(txt)}`;$('wan').textContent='Se abre el chat con tu mensaje ya armado. Solo envíalo.';
- rf.style.display='none';$('done').classList.add('on');
- if(!saved)msg('er','No pudimos guardar tu registro en línea, pero puedes mandarlo por WhatsApp.');
- $('done').scrollIntoView({block:'center',behavior:rmo?'auto':'smooth'});sb.disabled=false;if(saved)msg('','')});
-$('again').onclick=()=>{rf.reset();rf.style.display='';$('done').classList.remove('on');msg('','')};
+const okUrl=v=>{try{const u=new URL(v);return /^https?:$/.test(u.protocol)&&u.hostname.includes('.')&&!/\s/.test(v)}catch(_){return false}};
+const okContacto=v=>{v=v.trim();if(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v))return true;const d=v.replace(/[\s().+-]/g,'');return /^\d{10,13}$/.test(d)};
+const bad=(id,on)=>{const f=$(id).closest('.f');f.classList.toggle('bad',on);$(id).setAttribute('aria-invalid',on?'true':'false')};
+const buildWA=D=>{const txt=`Hola Eazy Money Fest, quiero tocar en el Vol. 3 (8 may 2027).\n\nNombre: ${D.nombre}\nAka: ${D.aka}\nContacto: ${D.contacto}\nEstilo: ${D.genero||'—'}\nRedes: ${D.redes}\nFotos / press kit: ${D.presskit||'Te las mando por este chat'}${D.mensaje?'\nMensaje: '+D.mensaje:''}`;return `https://wa.me/${WA}?text=${encodeURIComponent(txt)}`};
+let enviando=false;
+function validar(){let first=null;
+ const chk=(id,ok)=>{bad(id,!ok);if(!ok&&!first)first=id;return ok};
+ chk('n',!!$('n').value.trim());chk('a',!!$('a').value.trim());chk('c',okContacto($('c').value));
+ const r=fix($('r').value);if(chk('r',!!r&&okUrl(r)))$('r').value=r;
+ const p=fix($('p').value);if(!p)bad('p',false);else if(chk('p',okUrl(p)))$('p').value=p;
+ return first}
+['n','a','c','r','p'].forEach(i=>$(i).addEventListener('input',()=>{if($(i).closest('.f').classList.contains('bad'))bad(i,false)}));
+rf.addEventListener('submit',async e=>{e.preventDefault();if(enviando)return;
+ $('wafb').classList.remove('on');
+ const f=validar();if(f){msg('er','Revisa los campos marcados en rosa.');$(f).focus();return}
+ enviando=true;sb.disabled=true;sb.textContent='Enviando…';msg('','');
+ const D=Object.fromEntries(new FormData(rf));let saved=false,motivo='';
+ const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),15000);
+ try{const r=await fetch(ENDPOINT,{method:'POST',body:new FormData(rf),headers:{Accept:'application/json'},signal:ctl.signal});
+  if(r.ok)saved=true;else{let j=null;try{j=await r.json()}catch(_){}motivo=(j&&j.errors&&j.errors[0]&&j.errors[0].message)||('El servidor respondió '+r.status+'.')}}
+ catch(err){motivo=err&&err.name==='AbortError'?'Tardó demasiado en responder.':'No hay conexión con el servidor.'}
+ clearTimeout(to);enviando=false;sb.disabled=false;sb.textContent='Guardar mi registro ↗';
+ if(!saved){ /* NO se declara guardado: el formulario sigue visible con todo lo escrito */
+  msg('er','No pudimos guardar tu registro. '+motivo+' Tus datos siguen aquí: puedes intentarlo de nuevo o mandarlos por WhatsApp.');
+  $('wafb').href=buildWA(D);$('wafb').classList.add('on');fm.focus();return}
+ $('wa').href=buildWA(D);$('wan').textContent='Se abre el chat con tu mensaje ya armado. Solo envíalo.';
+ borrar();rf.style.display='none';$('done').classList.add('on');
+ $('done').scrollIntoView({block:'center',behavior:rmo?'auto':'smooth'});$('done').focus({preventScroll:true})});
+$('again').onclick=()=>{rf.reset();rf.style.display='';$('done').classList.remove('on');$('wafb').classList.remove('on');msg('','');$('n').focus()};
 
 /* entrada + botón fijo móvil */
 if('IntersectionObserver'in window&&!rmo){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>io.observe(e))}else document.querySelectorAll('.rv').forEach(e=>e.classList.add('on'));
-if('IntersectionObserver'in window){const seen=new Set(),so=new IntersectionObserver(es=>{es.forEach(x=>x.isIntersecting?seen.add(x.target):seen.delete(x.target));$('sticky').classList.toggle('off',seen.size>0)},{threshold:.15});so.observe($('registro'));so.observe(document.querySelector('footer'))}
+/* botón fijo móvil: oculto sobre la portada; aparece al pasarla y se esconde sobre el registro y el pie */
+if('IntersectionObserver'in window){const seen=new Set(),st=$('sticky');let heroVis=true;
+ const upd=()=>st.classList.toggle('off',heroVis||seen.size>0);
+ new IntersectionObserver(es=>{heroVis=es[es.length-1].isIntersecting;upd()},{threshold:0}).observe($('hero'));
+ const so=new IntersectionObserver(es=>{es.forEach(x=>x.isIntersecting?seen.add(x.target):seen.delete(x.target));upd()},{threshold:0});so.observe($('registro'));so.observe(document.querySelector('footer'))}
+else $('sticky').classList.remove('off');
 
 /* ===== EXTRAS v2 ===== */
 const aviso=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(aviso.t);aviso.t=setTimeout(()=>t.classList.remove('on'),2600)};
@@ -449,9 +528,11 @@ const FAQ=[
 $('fq').innerHTML=FAQ.map(x=>`<details class="fq"><summary>${esc(x[0])}</summary><p>${esc(x[1])}</p></details>`).join('');
 
 /* portada: foto de fondo, estrellas, spotlight, progreso */
-const hb=$('hbg');hb.style.backgroundImage=`url(${ASSETS_BASE}portada.jpg)`;
+const hb=$('hbg');hb.style.backgroundImage=`url(${ASSETS_BASE}portada.webp)`;{const t=new Image();t.onerror=()=>{hb.style.backgroundImage=`url(${ASSETS_BASE}portada.jpg)`};t.src=ASSETS_BASE+'portada.webp'}
 if(!rmo){$('stars').innerHTML=Array.from({length:22},()=>{const z=6+Math.random()*16;return `<i class="spk" style="left:${Math.random()*100}%;top:${Math.random()*100}%;width:${z}px;height:${z}px;animation-delay:${(Math.random()*4).toFixed(2)}s;animation-duration:${(2.6+Math.random()*3).toFixed(2)}s;background:${Math.random()>.35?'var(--neon)':'var(--vio)'}"></i>`}).join('')}
-if(matchMedia('(pointer:fine)').matches&&!rmo){const sp=$('spot');addEventListener('pointermove',e=>{sp.style.setProperty('--x',e.clientX+'px');sp.style.setProperty('--y',e.clientY+'px');sp.classList.add('on')},{passive:true});document.addEventListener('pointerleave',()=>sp.classList.remove('on'))}
+const hero=$('hero');
+if(matchMedia('(pointer:fine)').matches&&!rmo){const sp=$('spot');hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();sp.style.setProperty('--x',(e.clientX-r.left)+'px');sp.style.setProperty('--y',(e.clientY-r.top)+'px');sp.classList.add('on')},{passive:true});hero.addEventListener('pointerleave',()=>sp.classList.remove('on'))}
+if('IntersectionObserver'in window)new IntersectionObserver(es=>es.forEach(x=>hero.classList.toggle('off',!x.isIntersecting)),{threshold:0}).observe(hero);
 let rq=false;addEventListener('scroll',()=>{if(rq)return;rq=true;requestAnimationFrame(()=>{const h=document.documentElement,mx=h.scrollHeight-innerHeight;$('pt').style.transform=`scaleX(${mx>0?Math.min(1,scrollY/mx):0})`;if(!rmo&&scrollY<1200)hb.style.transform=`translateY(${scrollY*.18}px)`;rq=false})},{passive:true});
 
 /* clic en el logo: lluvia de estrellas */
@@ -462,14 +543,24 @@ if('IntersectionObserver'in window){const links=[...document.querySelectorAll('n
  const io2=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){links.forEach(l=>l.classList.remove('on'));const t=byId[x.target.id]||(x.target.id==='registro'?byId.participa:null);if(t)t.classList.add('on')}}),{rootMargin:'-40% 0px -55% 0px'});
  ['info','asi-se-vivio','participa','lugar','faq'].forEach(id=>{const e=document.getElementById(id);if(e)io2.observe(e)})}
 
+/* menú móvil */
+(()=>{const mb=$('mbtn'),mn=$('menu'),set=o=>{mn.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);$('mbl').textContent=o?'Cerrar':'Menú'};
+ mb.onclick=()=>set(!mn.classList.contains('open'));
+ mn.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&mn.classList.contains('open')){set(false);mb.focus()}});
+ document.addEventListener('click',e=>{if(mn.classList.contains('open')&&!e.target.closest('header'))set(false)});
+ matchMedia('(min-width:901px)').addEventListener('change',e=>{if(e.matches)set(false)})})();
+
 /* lightbox: deslizar con el dedo */
 (()=>{let x0=null;lb.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))})})();
 
-/* registro: guarda el borrador por si cierran la página */
-(()=>{const K='emf3-borrador',ids=['n','a','c','g','r','p','m'];
- try{const d=JSON.parse(localStorage.getItem(K)||'{}');ids.forEach(i=>{if(d[i]&&!$(i).value)$(i).value=d[i]})}catch(_){}
- rf.addEventListener('input',()=>{try{const d={};ids.forEach(i=>d[i]=$(i).value);localStorage.setItem(K,JSON.stringify(d))}catch(_){}});
- rf.addEventListener('submit',()=>setTimeout(()=>{if($('done').classList.contains('on'))try{localStorage.removeItem(K)}catch(_){}} ,1500))})();
+/* borrador: solo durante la sesión del navegador (sessionStorage), con aviso y botón para borrar */
+const K='emf3-borrador',IDS=['n','a','c','g','r','p','m'];
+function borrar(){try{sessionStorage.removeItem(K);localStorage.removeItem(K)}catch(_){}}
+try{localStorage.removeItem(K)}catch(_){}
+try{const d=JSON.parse(sessionStorage.getItem(K)||'{}');IDS.forEach(i=>{if(d[i]&&!$(i).value)$(i).value=d[i]})}catch(_){}
+rf.addEventListener('input',()=>{try{const d={};IDS.forEach(i=>d[i]=$(i).value);sessionStorage.setItem(K,JSON.stringify(d))}catch(_){}});
+$('clr').onclick=()=>{borrar();rf.reset();aviso('Borrador borrado ✓')};
 </script>
 </body>
 </html>
